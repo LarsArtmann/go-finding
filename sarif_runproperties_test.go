@@ -31,9 +31,11 @@ func TestSetRunPropertyExportsRunLevelBag(t *testing.T) {
 	if err := json.Unmarshal(sarif, &log); err != nil {
 		t.Fatalf("unmarshal SARIF: %v", err)
 	}
+
 	if len(log.Runs) != 1 {
 		t.Fatalf("runs = %d, want 1", len(log.Runs))
 	}
+
 	if got := log.Runs[0].Properties["go-finding/meta/enforcement"]; got != "gate" {
 		t.Fatalf("runs[0].properties[enforcement] = %v, want %q", got, "gate")
 	}
@@ -62,6 +64,7 @@ func TestRunPropertiesOmittedWhenUnset(t *testing.T) {
 		if err := json.Unmarshal(sarif, &log); err != nil {
 			t.Fatalf("unmarshal SARIF: %v", err)
 		}
+
 		for i, run := range log.Runs {
 			if run.Properties != nil {
 				t.Fatalf("runs[%d].properties present without SetRunProperty (zero-diff contract)", i)
@@ -84,9 +87,11 @@ func TestRunPropertiesRoundTripThroughSARIF(t *testing.T) {
 	if err != nil {
 		t.Fatalf("RunPropertiesFromSARIF(): %v", err)
 	}
+
 	if props["go-finding/meta/enforcement"] != "lint" {
 		t.Fatalf("round-trip enforcement = %v, want %q", props["go-finding/meta/enforcement"], "lint")
 	}
+
 	if props["scan-root"] != "/repo" {
 		t.Fatalf("round-trip scan-root = %v, want %q", props["scan-root"], "/repo")
 	}
@@ -97,6 +102,7 @@ func TestRunPropertiesFromSARIFEmptyLog(t *testing.T) {
 	if err != nil {
 		t.Fatalf("RunPropertiesFromSARIF(): %v", err)
 	}
+
 	if props != nil {
 		t.Fatalf("props = %v, want nil for a run-less log", props)
 	}
