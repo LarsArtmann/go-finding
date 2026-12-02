@@ -5,6 +5,7 @@ import (
 	"encoding/json/v2"
 	"fmt"
 	"io"
+	"maps"
 )
 
 // SARIFOption configures SARIF export behavior.
@@ -180,9 +181,7 @@ func (r *Report) buildsarifLog(results []sarifResult, cfg sarifExportConfig) sar
 // results are never mutated through an export call.
 func withCoverageProperties(properties map[string]any, summary Summary) map[string]any {
 	merged := make(map[string]any, len(properties)+1)
-	for key, value := range properties {
-		merged[key] = value
-	}
+	maps.Copy(merged, properties)
 
 	coverage := map[string]any{
 		"filesScanned":  summary.FilesScanned,

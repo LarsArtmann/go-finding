@@ -3,7 +3,7 @@ module github.com/larsartmann/go-finding/analysis
 go 1.27
 
 require (
-	github.com/larsartmann/go-finding v1.15.1
+	github.com/larsartmann/go-finding v1.16.0
 	golang.org/x/tools v0.52.0
 )
 
