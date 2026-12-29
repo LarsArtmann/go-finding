@@ -9,8 +9,8 @@ NOT live here — it is harvested into the root `TODO_LIST.md` and
 
 ## Live reports
 
-| Report                                                                                        | Scope                                                                       | Status             |
-| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------ |
+| Report                                                                                                                                        | Scope                                                                          | Status              |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------- |
 | [2026-12-29_19-11_merge-sarif-coverage-envelope-and-master-ci-triage](2026-12-29_19-11_merge-sarif-coverage-envelope-and-master-ci-triage.md) | Merge of `feat/sarif-coverage-envelope` + master CI triage + v1.16.0 train gap | **Latest snapshot** |
 
 ## Archive manifest — 2026-11-08 docs-health AUDIT sweep
