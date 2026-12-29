@@ -39,7 +39,7 @@ func RunPropertiesFromSARIF(ctx context.Context, data []byte) (map[string]any, e
 	}
 
 	if len(log.Runs) == 0 {
-		return nil, nil
+		return nil, nil //nolint:nilnil // deliberate absent-signal (nil map, nil error), pinned by TestRunPropertiesFromSARIFEmptyLog
 	}
 
 	return log.Runs[0].Properties, nil
