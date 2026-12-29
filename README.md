@@ -54,7 +54,7 @@ Each module is an independent Go module and is versioned with its own git tag:
 
 | Module   | Import path                                        | Tag                 |
 | -------- | -------------------------------------------------- | ------------------- |
-| Core     | `github.com/larsartmann/go-finding`                | `v1.15.1`           |
+| Core     | `github.com/larsartmann/go-finding`                | `v1.16.0`           |
 | Pipeline | `github.com/larsartmann/go-finding/pipeline`       | `pipeline/v*`       |
 | Analysis | `github.com/larsartmann/go-finding/analysis`       | `analysis/v*`       |
 | Tool SDK | `github.com/larsartmann/go-finding/toolsdk`        | `toolsdk/v*`        |
@@ -524,7 +524,7 @@ This project follows [Semantic Versioning](https://semver.org/). The API has bee
 The current version is available programmatically:
 
 ```go
-fmt.Println(finding.Version) // "1.15.1"
+fmt.Println(finding.Version) // "1.16.0"
 ```
 
 ## Documentation
